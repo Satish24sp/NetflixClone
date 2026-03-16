@@ -1,0 +1,651 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		088389411001176CB58D8B50 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C1036CFC4CBFEF4048FE23 /* DIContainer.swift */; };
+		08BF6DDAD6F7CE9AC85715AF /* FeatureHome in Frameworks */ = {isa = PBXBuildFile; productRef = 8150325A743855F33B3D687C /* FeatureHome */; };
+		0DA1213053F0E9A1A745AE74 /* AppCoordinator in Frameworks */ = {isa = PBXBuildFile; productRef = 19718805E8F29F42CBB150B0 /* AppCoordinator */; };
+		0DD6901C8CE39DB05DC84A24 /* FeaturePlayer in Frameworks */ = {isa = PBXBuildFile; productRef = 7B6F2A55216C99F3AAC87C71 /* FeaturePlayer */; };
+		18CCF24F06E4339C39325262 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4E444E689BA9AE2E5BB679 /* SceneDelegate.swift */; };
+		1D2F855C74B453602683EF6B /* ShowRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6DA964F62D60B50D6824CE /* ShowRepository.swift */; };
+		2138D13F03D10176DC9AD86D /* FeatureSearch in Frameworks */ = {isa = PBXBuildFile; productRef = 306149007A63557CF76BA4E1 /* FeatureSearch */; };
+		375D1C96695EB63B23EAC587 /* NetworkingKit in Frameworks */ = {isa = PBXBuildFile; productRef = D02257303C8E38C2E84257A6 /* NetworkingKit */; };
+		3810D055BBB6F2B031176EDC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F1A4AA51DA140338029F7CFD /* Assets.xcassets */; };
+		52C360B0392C875A3938E679 /* UIComponentsKit in Frameworks */ = {isa = PBXBuildFile; productRef = A013B9FB18709FB723979D9C /* UIComponentsKit */; };
+		56B35310BFAED6536A0B4690 /* NetflixTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11085677BB665280B509DED /* NetflixTests.swift */; };
+		63A180AEF804C9166D79ED91 /* FeatureSettings in Frameworks */ = {isa = PBXBuildFile; productRef = BC91B6DCAF12229CC70ACA6D /* FeatureSettings */; };
+		74699FB41E68116EFAAF16EF /* StorageKit in Frameworks */ = {isa = PBXBuildFile; productRef = CCB3010EC9CC14EA542D9BDF /* StorageKit */; };
+		966D5242637655B20F5B90A5 /* FeatureDownloads in Frameworks */ = {isa = PBXBuildFile; productRef = B97A9960A217C39A7F089810 /* FeatureDownloads */; };
+		A38A447712EC5E514D27BFD6 /* DomainKit in Frameworks */ = {isa = PBXBuildFile; productRef = 32FAB2020074B3A70E707F9F /* DomainKit */; };
+		A6F241F895BF6BF746BC8781 /* FeatureProfile in Frameworks */ = {isa = PBXBuildFile; productRef = AFAF541AF0FBD281AA6A69C8 /* FeatureProfile */; };
+		B0C31A1618A75CEDCF3ABA87 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 369F02EC120B245B71453A98 /* AppDelegate.swift */; };
+		B4C1DE4BEC1785E3BF237755 /* CoreKit in Frameworks */ = {isa = PBXBuildFile; productRef = 321E5A1577CE136B0438E9CA /* CoreKit */; };
+		CFB91A0A75B02E97EAA92F56 /* FeatureDetails in Frameworks */ = {isa = PBXBuildFile; productRef = 4728F04A513C3C3C6EA09E49 /* FeatureDetails */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		890D87CF8090B284542AF960 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6CED78F17CFBD9DD8645828E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 03C6C4482BD9EF1F029A058E;
+			remoteInfo = Netflix;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05C1036CFC4CBFEF4048FE23 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		15135947FA9749198AD91E86 /* Netflix.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Netflix.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		15A539B4BBFFD747DC860C34 /* FeatureProfile */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeatureProfile; path = Packages/FeatureProfile; sourceTree = SOURCE_ROOT; };
+		15B63FE47794953273344F46 /* StorageKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = StorageKit; path = Packages/StorageKit; sourceTree = SOURCE_ROOT; };
+		1B752E822447DB70F531EEF1 /* FeaturePlayer */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeaturePlayer; path = Packages/FeaturePlayer; sourceTree = SOURCE_ROOT; };
+		2A6DA964F62D60B50D6824CE /* ShowRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowRepository.swift; sourceTree = "<group>"; };
+		369F02EC120B245B71453A98 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3D1B7388722CDF8779647738 /* FeatureDownloads */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeatureDownloads; path = Packages/FeatureDownloads; sourceTree = SOURCE_ROOT; };
+		582FAC4A052BF5468D2E10D6 /* UIComponentsKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = UIComponentsKit; path = Packages/UIComponentsKit; sourceTree = SOURCE_ROOT; };
+		6099B4CE4C0B96E8F5693973 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7A400F5C63F5C6A7C42F51AD /* CoreKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CoreKit; path = Packages/CoreKit; sourceTree = SOURCE_ROOT; };
+		7E4E444E689BA9AE2E5BB679 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		8186C25539855B89B096F854 /* FeatureHome */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeatureHome; path = Packages/FeatureHome; sourceTree = SOURCE_ROOT; };
+		B0CA90A3EF7CF15073AD7263 /* FeatureSettings */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeatureSettings; path = Packages/FeatureSettings; sourceTree = SOURCE_ROOT; };
+		C4829AB6E74E2D0EC0DEBC34 /* DomainKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DomainKit; path = Packages/DomainKit; sourceTree = SOURCE_ROOT; };
+		D1263ADFF7C36DABD233586C /* FeatureDetails */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeatureDetails; path = Packages/FeatureDetails; sourceTree = SOURCE_ROOT; };
+		D165003613860234F17D44F6 /* FeatureSearch */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeatureSearch; path = Packages/FeatureSearch; sourceTree = SOURCE_ROOT; };
+		DEF10B6293F95DD651530F3A /* NetworkingKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = NetworkingKit; path = Packages/NetworkingKit; sourceTree = SOURCE_ROOT; };
+		E1BFB2F3619D386EE8DDE126 /* AppCoordinator */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AppCoordinator; path = Packages/AppCoordinator; sourceTree = SOURCE_ROOT; };
+		F11085677BB665280B509DED /* NetflixTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetflixTests.swift; sourceTree = "<group>"; };
+		F1A4AA51DA140338029F7CFD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F71CD7A63F9099A6A6FD9EDD /* NetflixTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NetflixTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		066F16F04F33E3FDD978CDF2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4C1DE4BEC1785E3BF237755 /* CoreKit in Frameworks */,
+				A38A447712EC5E514D27BFD6 /* DomainKit in Frameworks */,
+				375D1C96695EB63B23EAC587 /* NetworkingKit in Frameworks */,
+				74699FB41E68116EFAAF16EF /* StorageKit in Frameworks */,
+				52C360B0392C875A3938E679 /* UIComponentsKit in Frameworks */,
+				0DA1213053F0E9A1A745AE74 /* AppCoordinator in Frameworks */,
+				08BF6DDAD6F7CE9AC85715AF /* FeatureHome in Frameworks */,
+				2138D13F03D10176DC9AD86D /* FeatureSearch in Frameworks */,
+				CFB91A0A75B02E97EAA92F56 /* FeatureDetails in Frameworks */,
+				0DD6901C8CE39DB05DC84A24 /* FeaturePlayer in Frameworks */,
+				966D5242637655B20F5B90A5 /* FeatureDownloads in Frameworks */,
+				A6F241F895BF6BF746BC8781 /* FeatureProfile in Frameworks */,
+				63A180AEF804C9166D79ED91 /* FeatureSettings in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0ABF1C0911C87EA0E3370FF7 /* NetflixTests */ = {
+			isa = PBXGroup;
+			children = (
+				F11085677BB665280B509DED /* NetflixTests.swift */,
+			);
+			name = NetflixTests;
+			path = App/NetflixTests;
+			sourceTree = "<group>";
+		};
+		41D386F1A31D2DB845D62583 = {
+			isa = PBXGroup;
+			children = (
+				9D22DBB5D3285B7113D93F5E /* Netflix */,
+				0ABF1C0911C87EA0E3370FF7 /* NetflixTests */,
+				E6288D2BBD484DD50A4DB362 /* Packages */,
+				6FBE2BA3566718D9617F7B9B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6E14228B33A60636B4F03EBB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F1A4AA51DA140338029F7CFD /* Assets.xcassets */,
+				6099B4CE4C0B96E8F5693973 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6FBE2BA3566718D9617F7B9B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				15135947FA9749198AD91E86 /* Netflix.app */,
+				F71CD7A63F9099A6A6FD9EDD /* NetflixTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9D22DBB5D3285B7113D93F5E /* Netflix */ = {
+			isa = PBXGroup;
+			children = (
+				369F02EC120B245B71453A98 /* AppDelegate.swift */,
+				7E4E444E689BA9AE2E5BB679 /* SceneDelegate.swift */,
+				D7D85A53848E98DBAE0B34C8 /* DIContainer */,
+				6E14228B33A60636B4F03EBB /* Resources */,
+			);
+			name = Netflix;
+			path = App/Netflix;
+			sourceTree = "<group>";
+		};
+		D7D85A53848E98DBAE0B34C8 /* DIContainer */ = {
+			isa = PBXGroup;
+			children = (
+				05C1036CFC4CBFEF4048FE23 /* DIContainer.swift */,
+				2A6DA964F62D60B50D6824CE /* ShowRepository.swift */,
+			);
+			path = DIContainer;
+			sourceTree = "<group>";
+		};
+		E6288D2BBD484DD50A4DB362 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				E1BFB2F3619D386EE8DDE126 /* AppCoordinator */,
+				7A400F5C63F5C6A7C42F51AD /* CoreKit */,
+				C4829AB6E74E2D0EC0DEBC34 /* DomainKit */,
+				D1263ADFF7C36DABD233586C /* FeatureDetails */,
+				3D1B7388722CDF8779647738 /* FeatureDownloads */,
+				8186C25539855B89B096F854 /* FeatureHome */,
+				1B752E822447DB70F531EEF1 /* FeaturePlayer */,
+				15A539B4BBFFD747DC860C34 /* FeatureProfile */,
+				D165003613860234F17D44F6 /* FeatureSearch */,
+				B0CA90A3EF7CF15073AD7263 /* FeatureSettings */,
+				DEF10B6293F95DD651530F3A /* NetworkingKit */,
+				15B63FE47794953273344F46 /* StorageKit */,
+				582FAC4A052BF5468D2E10D6 /* UIComponentsKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		03C6C4482BD9EF1F029A058E /* Netflix */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10E529F0BACBE2FD6F4ECE56 /* Build configuration list for PBXNativeTarget "Netflix" */;
+			buildPhases = (
+				A73F5567AB68CE20F236027E /* Sources */,
+				D164318CE11ABF943EFAFB67 /* Resources */,
+				066F16F04F33E3FDD978CDF2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Netflix;
+			packageProductDependencies = (
+				321E5A1577CE136B0438E9CA /* CoreKit */,
+				32FAB2020074B3A70E707F9F /* DomainKit */,
+				D02257303C8E38C2E84257A6 /* NetworkingKit */,
+				CCB3010EC9CC14EA542D9BDF /* StorageKit */,
+				A013B9FB18709FB723979D9C /* UIComponentsKit */,
+				19718805E8F29F42CBB150B0 /* AppCoordinator */,
+				8150325A743855F33B3D687C /* FeatureHome */,
+				306149007A63557CF76BA4E1 /* FeatureSearch */,
+				4728F04A513C3C3C6EA09E49 /* FeatureDetails */,
+				7B6F2A55216C99F3AAC87C71 /* FeaturePlayer */,
+				B97A9960A217C39A7F089810 /* FeatureDownloads */,
+				AFAF541AF0FBD281AA6A69C8 /* FeatureProfile */,
+				BC91B6DCAF12229CC70ACA6D /* FeatureSettings */,
+			);
+			productName = Netflix;
+			productReference = 15135947FA9749198AD91E86 /* Netflix.app */;
+			productType = "com.apple.product-type.application";
+		};
+		23922035D6EBD3FCE39CD5BD /* NetflixTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E8C3A8FE8BF608A5950C987 /* Build configuration list for PBXNativeTarget "NetflixTests" */;
+			buildPhases = (
+				D4ACCAFEEC7FC7362397455F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1565F4D244548D5D1749F843 /* PBXTargetDependency */,
+			);
+			name = NetflixTests;
+			packageProductDependencies = (
+			);
+			productName = NetflixTests;
+			productReference = F71CD7A63F9099A6A6FD9EDD /* NetflixTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6CED78F17CFBD9DD8645828E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					03C6C4482BD9EF1F029A058E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					23922035D6EBD3FCE39CD5BD = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D0F133B6A2F0357BA3ACA3FE /* Build configuration list for PBXProject "Netflix" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 41D386F1A31D2DB845D62583;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3222B887906BB357295D8534 /* XCLocalSwiftPackageReference "Packages/AppCoordinator" */,
+				41D4BA42EC303D9A49DB390E /* XCLocalSwiftPackageReference "Packages/CoreKit" */,
+				7A4903F5EF37635683BEC3E5 /* XCLocalSwiftPackageReference "Packages/DomainKit" */,
+				EA3563E63A5F2212486C065C /* XCLocalSwiftPackageReference "Packages/FeatureDetails" */,
+				9CA6DFE6EEDBB918D4948A95 /* XCLocalSwiftPackageReference "Packages/FeatureDownloads" */,
+				2D32809898AB92FD05F9FBF9 /* XCLocalSwiftPackageReference "Packages/FeatureHome" */,
+				C2225E5D33CD70AEAF5E47D2 /* XCLocalSwiftPackageReference "Packages/FeaturePlayer" */,
+				BCBF06CA27FCE1AFDFDAD278 /* XCLocalSwiftPackageReference "Packages/FeatureProfile" */,
+				DBDD8B6F8EFBA2CD56F69D6C /* XCLocalSwiftPackageReference "Packages/FeatureSearch" */,
+				E5A9C8FB598061553EB81B8C /* XCLocalSwiftPackageReference "Packages/FeatureSettings" */,
+				FC5B91E422AE2957BF047FF9 /* XCLocalSwiftPackageReference "Packages/NetworkingKit" */,
+				0B7788210D5012D677E5AC69 /* XCLocalSwiftPackageReference "Packages/StorageKit" */,
+				6780BDEE66B649252DA3E424 /* XCLocalSwiftPackageReference "Packages/UIComponentsKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6FBE2BA3566718D9617F7B9B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				03C6C4482BD9EF1F029A058E /* Netflix */,
+				23922035D6EBD3FCE39CD5BD /* NetflixTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D164318CE11ABF943EFAFB67 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3810D055BBB6F2B031176EDC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A73F5567AB68CE20F236027E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0C31A1618A75CEDCF3ABA87 /* AppDelegate.swift in Sources */,
+				088389411001176CB58D8B50 /* DIContainer.swift in Sources */,
+				18CCF24F06E4339C39325262 /* SceneDelegate.swift in Sources */,
+				1D2F855C74B453602683EF6B /* ShowRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4ACCAFEEC7FC7362397455F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56B35310BFAED6536A0B4690 /* NetflixTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1565F4D244548D5D1749F843 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 03C6C4482BD9EF1F029A058E /* Netflix */;
+			targetProxy = 890D87CF8090B284542AF960 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		04EC813EA1CB5422638BF26B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		072DF0531B77F0361C656628 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		2A81A7C348E02F97F8FB2CFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Netflix/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netflix.clone;
+				PRODUCT_NAME = Netflix;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2CA482E44D56B65121926A29 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Netflix/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netflix.clone;
+				PRODUCT_NAME = Netflix;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DF607463033C77D7E0BEDD94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netflix.NetflixTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Netflix.app/Netflix";
+			};
+			name = Release;
+		};
+		FEF0B4437D034493517B0748 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netflix.NetflixTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Netflix.app/Netflix";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		10E529F0BACBE2FD6F4ECE56 /* Build configuration list for PBXNativeTarget "Netflix" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CA482E44D56B65121926A29 /* Debug */,
+				2A81A7C348E02F97F8FB2CFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7E8C3A8FE8BF608A5950C987 /* Build configuration list for PBXNativeTarget "NetflixTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FEF0B4437D034493517B0748 /* Debug */,
+				DF607463033C77D7E0BEDD94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D0F133B6A2F0357BA3ACA3FE /* Build configuration list for PBXProject "Netflix" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				072DF0531B77F0361C656628 /* Debug */,
+				04EC813EA1CB5422638BF26B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0B7788210D5012D677E5AC69 /* XCLocalSwiftPackageReference "Packages/StorageKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/StorageKit;
+		};
+		2D32809898AB92FD05F9FBF9 /* XCLocalSwiftPackageReference "Packages/FeatureHome" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FeatureHome;
+		};
+		3222B887906BB357295D8534 /* XCLocalSwiftPackageReference "Packages/AppCoordinator" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/AppCoordinator;
+		};
+		41D4BA42EC303D9A49DB390E /* XCLocalSwiftPackageReference "Packages/CoreKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/CoreKit;
+		};
+		6780BDEE66B649252DA3E424 /* XCLocalSwiftPackageReference "Packages/UIComponentsKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/UIComponentsKit;
+		};
+		7A4903F5EF37635683BEC3E5 /* XCLocalSwiftPackageReference "Packages/DomainKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/DomainKit;
+		};
+		9CA6DFE6EEDBB918D4948A95 /* XCLocalSwiftPackageReference "Packages/FeatureDownloads" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FeatureDownloads;
+		};
+		BCBF06CA27FCE1AFDFDAD278 /* XCLocalSwiftPackageReference "Packages/FeatureProfile" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FeatureProfile;
+		};
+		C2225E5D33CD70AEAF5E47D2 /* XCLocalSwiftPackageReference "Packages/FeaturePlayer" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FeaturePlayer;
+		};
+		DBDD8B6F8EFBA2CD56F69D6C /* XCLocalSwiftPackageReference "Packages/FeatureSearch" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FeatureSearch;
+		};
+		E5A9C8FB598061553EB81B8C /* XCLocalSwiftPackageReference "Packages/FeatureSettings" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FeatureSettings;
+		};
+		EA3563E63A5F2212486C065C /* XCLocalSwiftPackageReference "Packages/FeatureDetails" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FeatureDetails;
+		};
+		FC5B91E422AE2957BF047FF9 /* XCLocalSwiftPackageReference "Packages/NetworkingKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/NetworkingKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		19718805E8F29F42CBB150B0 /* AppCoordinator */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AppCoordinator;
+		};
+		306149007A63557CF76BA4E1 /* FeatureSearch */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeatureSearch;
+		};
+		321E5A1577CE136B0438E9CA /* CoreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreKit;
+		};
+		32FAB2020074B3A70E707F9F /* DomainKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DomainKit;
+		};
+		4728F04A513C3C3C6EA09E49 /* FeatureDetails */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeatureDetails;
+		};
+		7B6F2A55216C99F3AAC87C71 /* FeaturePlayer */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeaturePlayer;
+		};
+		8150325A743855F33B3D687C /* FeatureHome */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeatureHome;
+		};
+		A013B9FB18709FB723979D9C /* UIComponentsKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UIComponentsKit;
+		};
+		AFAF541AF0FBD281AA6A69C8 /* FeatureProfile */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeatureProfile;
+		};
+		B97A9960A217C39A7F089810 /* FeatureDownloads */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeatureDownloads;
+		};
+		BC91B6DCAF12229CC70ACA6D /* FeatureSettings */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeatureSettings;
+		};
+		CCB3010EC9CC14EA542D9BDF /* StorageKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StorageKit;
+		};
+		D02257303C8E38C2E84257A6 /* NetworkingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NetworkingKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6CED78F17CFBD9DD8645828E /* Project object */;
+}

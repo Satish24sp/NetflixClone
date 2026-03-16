@@ -1,0 +1,80 @@
+name: Netflix
+options:
+  bundleIdPrefix: com.netflix
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "26.3"
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Automatic
+packages:
+  CoreKit:
+    path: Packages/CoreKit
+  DomainKit:
+    path: Packages/DomainKit
+  NetworkingKit:
+    path: Packages/NetworkingKit
+  StorageKit:
+    path: Packages/StorageKit
+  UIComponentsKit:
+    path: Packages/UIComponentsKit
+  AppCoordinator:
+    path: Packages/AppCoordinator
+  FeatureHome:
+    path: Packages/FeatureHome
+  FeatureSearch:
+    path: Packages/FeatureSearch
+  FeatureDetails:
+    path: Packages/FeatureDetails
+  FeaturePlayer:
+    path: Packages/FeaturePlayer
+  FeatureDownloads:
+    path: Packages/FeatureDownloads
+  FeatureProfile:
+    path: Packages/FeatureProfile
+  FeatureSettings:
+    path: Packages/FeatureSettings
+targets:
+  Netflix:
+    type: application
+    platform: iOS
+    sources:
+      - App/Netflix
+    resources:
+      - App/Netflix/Resources
+    dependencies:
+      - package: CoreKit
+      - package: DomainKit
+      - package: NetworkingKit
+      - package: StorageKit
+      - package: UIComponentsKit
+      - package: AppCoordinator
+      - package: FeatureHome
+      - package: FeatureSearch
+      - package: FeatureDetails
+      - package: FeaturePlayer
+      - package: FeatureDownloads
+      - package: FeatureProfile
+      - package: FeatureSettings
+    settings:
+      base:
+        INFOPLIST_FILE: App/Netflix/Resources/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.netflix.clone
+        PRODUCT_NAME: Netflix
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+    scheme:
+      testTargets:
+        - NetflixTests
+  NetflixTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - App/NetflixTests
+    dependencies:
+      - target: Netflix
